@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T10:49+09:00",
+ "updated_at": "2026-11-30T11:25+09:00",
  "items": {
   "bank_rate": {
    "value": 4.98,
@@ -111,8 +111,11 @@
    "hash": "1e63319a49cf735e",
    "source": "서울부동산정보광장 · 토지거래허가구역 지정현황(서울시)",
    "url": "https://land.seoul.go.kr/land/other/appointStatusSeoul.do",
-   "fetched": "2026-11-29"
+   "fetched": "2026-11-30"
   }
  },
- "errors": {}
+ "errors": {
+  "bank_rate": "URLError: <urlopen error timed out>",
+  "bogeumjari_rate": "RuntimeError: 보금자리론 금리표를 찾지 못함 (페이지 구조 변경?)"
+ }
 }
