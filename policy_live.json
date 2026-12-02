@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T18:42+09:00",
+ "updated_at": "2026-12-03T01:34+09:00",
  "items": {
   "bank_rate": {
    "value": 4.98,
@@ -7,7 +7,7 @@
    "period": "2026-10",
    "source": "한국은행 ECOS · 예금은행 주택담보대출 금리(신규취급액, 121Y006)",
    "url": "https://ecos.bok.or.kr",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-03"
   },
   "bogeumjari_rate": {
    "value": 5.2,
@@ -21,7 +21,7 @@
   },
   "seoul_toheoje": {
    "value": true,
-   "period": "2026-11-03",
+   "period": "2026-11-19",
    "zones": [
     {
      "by": "서울시장",
@@ -62,8 +62,8 @@
      "by": "서울시장",
      "name": "신속통합기획",
      "since": "2022-01-02",
-     "area": "10.33",
-     "note": "161개소"
+     "area": "10.74",
+     "note": "167개소"
     },
     {
      "by": "서울시장",
@@ -108,10 +108,10 @@
      "note": "하남감일2 공공주택지구_송파구 방이동·오금동 일대"
     }
    ],
-   "hash": "1e63319a49cf735e",
+   "hash": "7e9e3c5ce1256a95",
    "source": "서울부동산정보광장 · 토지거래허가구역 지정현황(서울시)",
    "url": "https://land.seoul.go.kr/land/other/appointStatusSeoul.do",
-   "fetched": "2026-12-01"
+   "fetched": "2026-12-03"
   }
  },
  "errors": {
