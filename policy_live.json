@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T09:32+09:00",
+ "updated_at": "2026-12-29T12:28+09:00",
  "items": {
   "bank_rate": {
    "value": 4.98,
@@ -21,7 +21,7 @@
   },
   "seoul_toheoje": {
    "value": true,
-   "period": "2026-11-19",
+   "period": "2026-12-29",
    "zones": [
     {
      "by": "서울시장",
@@ -62,14 +62,14 @@
      "by": "서울시장",
      "name": "신속통합기획",
      "since": "2022-01-02",
-     "area": "10.74",
-     "note": "167개소"
+     "area": "10.62",
+     "note": "166개소"
     },
     {
      "by": "서울시장",
      "name": "공공재개발",
      "since": "2021-01-26",
-     "area": "1.76",
+     "area": "1.79",
      "note": "32개소"
     },
     {
@@ -108,13 +108,14 @@
      "note": "하남감일2 공공주택지구_송파구 방이동·오금동 일대"
     }
    ],
-   "hash": "7e9e3c5ce1256a95",
+   "hash": "4225d26e595c2515",
    "source": "서울부동산정보광장 · 토지거래허가구역 지정현황(서울시)",
    "url": "https://land.seoul.go.kr/land/other/appointStatusSeoul.do",
-   "fetched": "2026-12-28"
+   "fetched": "2026-12-29"
   }
  },
  "errors": {
+  "bank_rate": "URLError: <urlopen error timed out>",
   "bogeumjari_rate": "RuntimeError: 보금자리론 금리표를 찾지 못함 (페이지 구조 변경?)"
  }
 }
