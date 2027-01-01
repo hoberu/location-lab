@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T10:29+09:00",
+ "updated_at": "2027-01-01T10:46+09:00",
  "items": {
   "bank_rate": {
    "value": 4.96,
@@ -7,7 +7,7 @@
    "period": "2026-11",
    "source": "한국은행 ECOS · 예금은행 주택담보대출 금리(신규취급액, 121Y006)",
    "url": "https://ecos.bok.or.kr",
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   },
   "bogeumjari_rate": {
    "value": 5.2,
@@ -111,7 +111,7 @@
    "hash": "862bcbbef608e4df",
    "source": "서울부동산정보광장 · 토지거래허가구역 지정현황(서울시)",
    "url": "https://land.seoul.go.kr/land/other/appointStatusSeoul.do",
-   "fetched": "2026-12-31"
+   "fetched": "2027-01-01"
   }
  },
  "errors": {
